@@ -1,0 +1,5 @@
+{
+  "name": "업무 현황 통합 마스터",
+  "description": "여러 시트로 분산된 팀원들의 업무 현황을 하나의 시트로 깔끔하게 통합해주는 도구입니다.",
+  "requestFramePermissions": []
+}

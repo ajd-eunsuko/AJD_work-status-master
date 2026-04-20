@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ajd-work-status",
+  "compatibility_date": "2026-04-16",
+  "compatibility_flags": ["nodejs_compat"],
+  "pages_build_output_dir": "./dist",
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ajd-work-status",
+      "database_id": "b97dd0c5-2591-4c06-91e7-9ea94a65a5d1"
+    }
+  ]
+}
